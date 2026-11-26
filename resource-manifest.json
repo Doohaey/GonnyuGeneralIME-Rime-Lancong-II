@@ -12,137 +12,137 @@
     },
     {
       "path": "gannyu_lancong.dict.yaml",
-      "sha256": "4091c8f3a77341002047c488fa6d898ccb37607636b495071a740d6d5cd65eef",
-      "size": 21240864
+      "sha256": "a4c7b13dfaaea7222a85de4277ccfec4676064597a24bfdb8567e5b93679175b",
+      "size": 21273540
     },
     {
       "path": "gannyu_lancong_new_rel.dict.yaml",
-      "sha256": "922bf02194e4670b7c018f5f61305235934bf0258dd297455914d0e8e5a8314d",
-      "size": 20297501
+      "sha256": "b52ae7e9b1e6bb747475fa73893c3e156ea2879149d14cd46f140c124e4da797",
+      "size": 20329809
     },
     {
       "path": "gannyu_lancong_old_rel.dict.yaml",
-      "sha256": "dd1ec8c21d855d9741ae350ea20597fbc64af043f08c067a19e8a4db66829098",
-      "size": 20552077
+      "sha256": "dd9f66281c6871809e5af0359ee5c8bf90af703c5d4159b811f0ba4773cbf8e2",
+      "size": 20584267
     },
     {
       "path": "konny_lancong_II.schema.yaml",
-      "sha256": "7a2e7f825fd6907b960dac869dfc411b3af7abdb952f68fee27b9de41976c172",
+      "sha256": "a6fb04c884c2c52c44b226d0c818e9f4d35ba404e75c0cb19577d4c60cce324e",
       "size": 16901
     },
     {
       "path": "konny_lancong_II_both_norel.schema.yaml",
-      "sha256": "d9b40cd0314077d49f624873099bf0cf148e9c70b4907ce6ae1c2b40a300f9b8",
+      "sha256": "99d9cc3312b338d30267bb1f83a19c3777be97a233682f92b396cb3ad4ab7664",
       "size": 45028
     },
     {
       "path": "konny_lancong_II_both_norel_gan.schema.yaml",
-      "sha256": "bf99bfa17e7609237ff830adb4bfe1c3dbf0e8f3bfd51c45b1186693e840aaa6",
+      "sha256": "724be317c7639ed42cbc7d6b5257688a09c613145427bc4391209f5cd108fb6c",
       "size": 45058
     },
     {
       "path": "konny_lancong_II_both_norel_gan_nowenbai.schema.yaml",
-      "sha256": "64d0990571ee736e6a5ef108bc5b3fc4f41ca4912a6c96b1dc72910f0f7da81f",
+      "sha256": "a2bfbe21d9bf0ff5aa39cd2d753221ea14e3aa7a461297dfa809be6f46d45524",
       "size": 45077
     },
     {
       "path": "konny_lancong_II_both_norel_nowenbai.schema.yaml",
-      "sha256": "821729364ed518d348a73f2eea2b9cb0773edaeea9d15a2277f8a6601d770e62",
+      "sha256": "336541127806af8b0187f82752e066d9a5b3a6b764bcf4e3d9e641d4dc68b759",
       "size": 45047
     },
     {
       "path": "konny_lancong_II_gan.schema.yaml",
-      "sha256": "bee5a41cf1b7dfc45fd3d483ec243ea4dd8e3c65ee4cf53765ebdab0fddd7fa0",
+      "sha256": "33b3fe56ea26443457e96a3ca7e0c40d2bec8ce53e79cd4bb1441b403ad36538",
       "size": 14531
     },
     {
       "path": "konny_lancong_II_gan_nowenbai.schema.yaml",
-      "sha256": "9dc34ff4529e20766b08b2baf98601af4a1cc21d1a69442b79f6cd949bb0ea43",
+      "sha256": "533f0dfc5bcaad5d76c4d50635997ba63c4ab27c9a3e041d4863adc5abba30fe",
       "size": 14550
     },
     {
       "path": "konny_lancong_II_new_norel.schema.yaml",
-      "sha256": "bba120150fa59b1f1e9637affb9505b9f83b90589478f9c9f68c67fb1b42d4c0",
+      "sha256": "0e9ba1b48aa42c146333c4937468c53708c558ba9acefee925ad17989c83d821",
       "size": 45042
     },
     {
       "path": "konny_lancong_II_new_norel_gan.schema.yaml",
-      "sha256": "5398b6c1662bb4e56bcbb6269ca65adf467f8d5fa504b861a411f7ce7a940a14",
+      "sha256": "a0fd89edb1ea597aef2c35ed774365d638b7b887e99c654b9e17db770a5e5f33",
       "size": 45072
     },
     {
       "path": "konny_lancong_II_new_norel_gan_nowenbai.schema.yaml",
-      "sha256": "0066e6c9c31d94e07f39cca5b0f3d235fd1fcce6bb19385992e4fef581d81ab3",
+      "sha256": "10acb4f03e3bd6866cbc6d32bef6b3ba6f259bfae13f62dffc54e9e7930486a9",
       "size": 45091
     },
     {
       "path": "konny_lancong_II_new_norel_nowenbai.schema.yaml",
-      "sha256": "12e9daddb8929511371a2a71b531d9e1acd4faa74e6f70c67cc7292d7a539331",
+      "sha256": "a94d945886c493c225d93e8ed8a1e2cb0ab422e7f3b71eaef705fc5beb349da3",
       "size": 45061
     },
     {
       "path": "konny_lancong_II_new_rel.schema.yaml",
-      "sha256": "fb57145e417cfcc6e900002d87216c9f91d97b0d895a8754db55c0415e654ebb",
+      "sha256": "8b09fb4c073997841a12c8f483dc5f243232042428aab9257fdc0c24a7267d75",
       "size": 14533
     },
     {
       "path": "konny_lancong_II_new_rel_gan.schema.yaml",
-      "sha256": "8bc0397bc7aee0d29339f0be1830229bba7f55cf575dd762ca73a26a71fc02f0",
+      "sha256": "6f53d58d55d1e27b3b01f4d04d2eae921ae9310188813dec88c7623ebd8e5a95",
       "size": 14563
     },
     {
       "path": "konny_lancong_II_new_rel_gan_nowenbai.schema.yaml",
-      "sha256": "515daa8541c5f7f2b4586ff8424f19b8d63e5fd611b033bea0475a47523b6bd3",
+      "sha256": "d2304123da7605f368b96fb2e05d9535a6e7f550ca958f0918d0b14c14cd58a3",
       "size": 14582
     },
     {
       "path": "konny_lancong_II_new_rel_nowenbai.schema.yaml",
-      "sha256": "eb17e2ee154560fe5c2acbb5b443b0ac388e226c728bd675591ba1261fd86eed",
+      "sha256": "1eaad1a7099433aff77cf4835a4dd4c42f24dcc1009482a5a7eaaac94fcb3b99",
       "size": 14552
     },
     {
       "path": "konny_lancong_II_nowenbai.schema.yaml",
-      "sha256": "3d702dc8ef0be8f0a1bb1b0a1136933e97d3b509f58df4c3dfbf2e05749d04c5",
+      "sha256": "d66a81d091a3efd4bd6023321d69cee0d5d9eb2df2c76aec8e417f398232efc3",
       "size": 14520
     },
     {
       "path": "konny_lancong_II_old_norel.schema.yaml",
-      "sha256": "cc60da8e1b3d53c0ddc9019c32745fe438d9065079a03e081a1eaf8097e09b32",
+      "sha256": "f725713b4f6f3172c914ac43e3ce84cd2e274b4f29e36e34a9e29071ee4d9ef8",
       "size": 45042
     },
     {
       "path": "konny_lancong_II_old_norel_gan.schema.yaml",
-      "sha256": "0cb9f696bb6a4d64c6d8732b3941a83853f3d5b901677e26ef076d41a35b554c",
+      "sha256": "13c5223fa37ff873305c03ed982ac2ab7a961b95ceaedc0fb3396115eb243ad9",
       "size": 45072
     },
     {
       "path": "konny_lancong_II_old_norel_gan_nowenbai.schema.yaml",
-      "sha256": "c9fe549c15cb41f4caa18faa46f5395ad14a574dee8251d42c33b4af0311953b",
+      "sha256": "4e46d9f17bcfff476857a309a124d344bef230fde9e6f6f57750f4603b9155ff",
       "size": 45091
     },
     {
       "path": "konny_lancong_II_old_norel_nowenbai.schema.yaml",
-      "sha256": "119eb0ffa2418464690b15050bd3e1497c860090439682ed73880c2f9009421e",
+      "sha256": "2d92f2b897ad8356cab147f3828aef12232de00a68fa6369d9c02894ee4e0a5b",
       "size": 45061
     },
     {
       "path": "konny_lancong_II_old_rel.schema.yaml",
-      "sha256": "85591bc46f81a2592bc9045b13eaba93d8f88583a42dd3f629d10c4a48c2a11d",
+      "sha256": "90d4f733b29344b080b4e90a66490e0eab1a881ff74087cac4bddee931a31c88",
       "size": 14533
     },
     {
       "path": "konny_lancong_II_old_rel_gan.schema.yaml",
-      "sha256": "71e78ea0270a439be1c225e27952e74261d7d35f4e67b237625e48f2892a1996",
+      "sha256": "c73d1698f26010562768a103e168c2bffea5478d0fefe2814e4d695c38466e0f",
       "size": 14563
     },
     {
       "path": "konny_lancong_II_old_rel_gan_nowenbai.schema.yaml",
-      "sha256": "3ea4373d870d6447a6b0a9b4bca3dd5df843b375ad77f5040ac8c68e9077c468",
+      "sha256": "09da67f6289524155dbbe36730b5b00eb4652ec59f710606b41c8df409127f5d",
       "size": 14582
     },
     {
       "path": "konny_lancong_II_old_rel_nowenbai.schema.yaml",
-      "sha256": "b1bac6bbeb2bfce0f3c86b5c64284aa40d6cf11ea1c34ec7bd72a6b1bc91bcbf",
+      "sha256": "c3456624579b8405f3b49f4a81bdbc40f422c533e26cdc06d53e83c3ae70efb6",
       "size": 14552
     },
     {
@@ -167,63 +167,63 @@
     },
     {
       "path": "lua/gannyu_lancong_annotations.bin",
-      "sha256": "f344b6b362c445b2e490e1d260ae8bf5f866980f1f6b330687d1f3d54e882c6c",
-      "size": 5169013
+      "sha256": "59061b921f4e249d6d874bcbbb7b8e3b62e8bf64417939c7bac4418e3e84d5af",
+      "size": 5172796
     },
     {
       "path": "lua/gannyu_lancong_both_norel_annotations.bin",
-      "sha256": "f8e1ace9e6c59e208cc92506fb97b2a38369b492b37eb793f05ed2ef5ca7c07c",
-      "size": 4995326
+      "sha256": "0475da8f886cecfc1f341ca21e20ad4d97045024cc7fec0fa8a91bcdf0d98af3",
+      "size": 4999109
     },
     {
       "path": "lua/gannyu_lancong_both_norel_data.lua",
-      "sha256": "2328b5c028008a916f44350318bda01a917aae4fb0c85bdaa47ea5c165d26d98",
-      "size": 904217
+      "sha256": "82c19ebb9bf0b1b69dabd86d7385ed58437e56bd44613ad60d0f00aeed8f14ab",
+      "size": 904219
     },
     {
       "path": "lua/gannyu_lancong_data.lua",
-      "sha256": "605a22a4bfe6e57f6baeee735018eb5d45cec25c161c7a26e6324e3a710f7de5",
-      "size": 951581
+      "sha256": "fec87e6558ea847c239022311b58c065480290b5fd162f6605f7f2e41eb9b137",
+      "size": 951583
     },
     {
       "path": "lua/gannyu_lancong_new_norel_annotations.bin",
-      "sha256": "e63fe5e406f82ecec8dddd419e7b134fa0ac5a6171b73ce3a217944632918a07",
-      "size": 4667222
+      "sha256": "2ca77b7a13524740b8877d1c21a10722b4daf61ae2b49f727785732919080cf2",
+      "size": 4670852
     },
     {
       "path": "lua/gannyu_lancong_new_norel_data.lua",
-      "sha256": "c5eba6664bf09d451d9256dbabe901dbd35923120cf7e75d5d2aabba6ec34cf3",
-      "size": 904210
+      "sha256": "0f5dd66b792fd2f9c861489f17a5e7c602d8978f6e3a404f094ff78c4b067f37",
+      "size": 904212
     },
     {
       "path": "lua/gannyu_lancong_new_rel_annotations.bin",
-      "sha256": "07d199cddab123faa3a4dd8fbf6c47138d8287034361dbf89087164e3e27990f",
-      "size": 4835794
+      "sha256": "f0e9eed990bc99d06a9a618602d7c0736ed1bd7680ec6b8e98eafacb650e49fb",
+      "size": 4839424
     },
     {
       "path": "lua/gannyu_lancong_new_rel_data.lua",
-      "sha256": "a46a939e26d26a028d79728a4282f2bcc59d5b7dcf3dcaad777be55a66e99a41",
-      "size": 951582
+      "sha256": "cf136ce93410b7155eda561a6cb7a49cf40adbe0076b3ad6681c26d636197ec1",
+      "size": 951584
     },
     {
       "path": "lua/gannyu_lancong_old_norel_annotations.bin",
-      "sha256": "d4d323217c8cd94e20919d4b1e930c32b93953cfc570f188fd73f82691892b1b",
-      "size": 4667522
+      "sha256": "f1ee69d887f54b0524682c1bd6186c6248a524fc451ad55c69a632163fc4cddf",
+      "size": 4671153
     },
     {
       "path": "lua/gannyu_lancong_old_norel_data.lua",
-      "sha256": "84b0211ade0f0330987cb096286840b4c7b8c0cff209428d57f75e4ae9b38fe0",
-      "size": 904176
+      "sha256": "04904ab2c54c1dc29bae7dfea6bdc7a473fbb455c8a9037b876a524dba05d42c",
+      "size": 904178
     },
     {
       "path": "lua/gannyu_lancong_old_rel_annotations.bin",
-      "sha256": "14288a95f6df1ee914d181a957ea5da13a8445fc2b0766324dd8af44f8066cce",
-      "size": 4836204
+      "sha256": "1fa7bfe27bf7983e2d3603e96638e7277bbc47631b5cfa0806e470be1543bb97",
+      "size": 4839835
     },
     {
       "path": "lua/gannyu_lancong_old_rel_data.lua",
-      "sha256": "f9d8bc610b4d760c35afb28c0b4a1a24cbc736ad0b780306a5df4d522ea6d182",
-      "size": 951549
+      "sha256": "59227d895f02ce17c99894dce6056c3aec209cc1143db217d207de621bd014e6",
+      "size": 951551
     },
     {
       "path": "lua/gannyu_options_translator.lua",
@@ -246,7 +246,7 @@
       "size": 11645
     }
   ],
-  "product_version": "1.3.5",
+  "product_version": "1.3.6",
   "regions": [
     {
       "id": "lancong",
@@ -254,5 +254,5 @@
       "schema_id": "konny_lancong_II"
     }
   ],
-  "schema_version": "1.3.5"
+  "schema_version": "1.3.6"
 }
