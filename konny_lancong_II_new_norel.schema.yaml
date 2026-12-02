@@ -1,7 +1,7 @@
 schema:
   schema_id: konny_lancong_II_new_norel
   name: lancong
-  version: "1.3.6"
+  version: "1.3.7"
 translator:
   dictionary: gannyu_lancong_new_rel
   prism: konny_lancong_II_new_rel
