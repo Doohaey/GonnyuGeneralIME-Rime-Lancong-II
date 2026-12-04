@@ -316,6 +316,7 @@ return {
     ["nit"] = "njit",
     ["niu"] = "nju",
     ["niuk"] = "njuh",
+    ["niung"] = "njung",
     ["niê"] = "nje",
     ["niên"] = "njen",
     ["niêt"] = "njet",
