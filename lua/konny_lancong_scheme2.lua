@@ -2,7 +2,6 @@ return {
   spellings = {
     ["a"] = "a",
     ["ai"] = "ai",
-    ["an"] = "an",
     ["ba"] = "pa",
     ["bai"] = "pai",
     ["bak"] = "pah",
