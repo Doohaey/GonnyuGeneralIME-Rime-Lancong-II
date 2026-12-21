@@ -343,6 +343,7 @@ return {
     ["pat"] = "phat",
     ["pau"] = "phau",
     ["pen"] = "phern",
+    ["pet"] = "phirt",
     ["pi"] = "phi",
     ["piak"] = "phiah",
     ["piang"] = "phiang",

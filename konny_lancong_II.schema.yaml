@@ -2,7 +2,7 @@
 schema:
   schema_id: konny_lancong_II
   name: 赣语－南昌（二式·组合式）
-  version: "1.3.11"
+  version: "1.3.12"
   dependencies:
     - konny_lancong_II_nowenbai
     - konny_lancong_II_gan
@@ -426,6 +426,7 @@ speller:
     - derive/^Gpau$/Fphau/
     - derive/^Gpen$/Fphern/
     - derive/^Gpen$/Fphirn/
+    - derive/^Gpet$/Fphirt/
     - derive/^Gpi$/Fphi/
     - derive/^Gpiak$/Fphiah/
     - derive/^Gpiang$/Fphiang/
