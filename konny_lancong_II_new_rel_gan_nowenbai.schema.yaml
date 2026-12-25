@@ -1,7 +1,7 @@
 schema:
   schema_id: konny_lancong_II_new_rel_gan_nowenbai
   name: lancong
-  version: "1.4.2"
+  version: "1.4.3"
 translator:
   dictionary: gannyu_lancong_new_rel
   prism: konny_lancong_II_new_rel_gan_nowenbai
@@ -136,6 +136,7 @@ speller:
     - derive/^Ggang$/Fkang/
     - derive/^Ggat$/Fkat/
     - derive/^Ggau$/Fkau/
+    - derive/^Gge$/Fker/
     - derive/^Ggiê$/Fkie/
     - derive/^Ggiên$/Fkien/
     - derive/^Ggiêt$/Fkiet/
@@ -494,6 +495,7 @@ speller:
     - derive/^Gxiu$/Fxiu/
     - derive/^Gxiuk$/Fxiuh/
     - derive/^Gxiung$/Fxiung/
+    - derive/^Gxiê$/Fxie/
     - derive/^Gxiêk$/Fxieh/
     - derive/^Gxiên$/Fxien/
     - derive/^Gxiêt$/Fxiet/
